@@ -1,0 +1,14 @@
+{
+  "voice": {
+    "reconnect": true,
+    "userStop": true,
+    "liveTranscript": true,
+    "noAlertApi": true
+  },
+  "scenarioChecks": {
+    "total": 100,
+    "passed": 100,
+    "passRate": 1
+  },
+  "note": "These are structural quality gates, not a human useful-answer score."
+}
